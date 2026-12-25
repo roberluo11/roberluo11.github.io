@@ -87,6 +87,12 @@ p,dd,li,figcaption,.time span{text-wrap:pretty}.wrap{max-width:1136px}.role i{fo
 td:first-child{width:9.5em}.time li{grid-template-columns:7em minmax(0,1fr)}.time li:before{left:calc(7em + 18px)}.time li:not(:last-child):after{left:calc(7em + 23.5px)}.time .tw:before{left:calc(7em + 13px)}
 @media(min-width:960px){.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:0 72px;align-items:center;padding:clamp(36px,4.5vw,60px) 0 clamp(44px,5vw,68px)}.intro h1{padding-top:0;font-size:clamp(3.25rem,5.2vw,4rem)}:lang(zh) .intro h1{font-size:clamp(2.5rem,3.9vw,3rem)}.intro .fig{display:block;border:0;margin:0;padding:0}.fig svg{display:none}.fig svg.alta{display:block}.intro figcaption{margin-top:26px}}
 @media(max-width:760px){.role i{margin:0 .2em}.par,.end .wrap{grid-template-columns:1fr}.time li{grid-template-columns:1fr}.time li:before{left:0}.time .tw:before{left:-5px}.time li:not(:last-child):after{left:5.5px}td:first-child{width:auto}}
+.top .sec{gap:26px}.top .lang{margin-left:16px;padding-left:26px;border-left:1px solid var(--pale)}
+.hero .fig{display:block}.hero .fig svg{display:block;margin-top:20px}.hero .fig figcaption{margin:0;font-size:1.125rem;line-height:1.45;color:var(--ink)}.nota{font-size:.9375rem;line-height:1.4;color:var(--soft);margin-top:12px}
+@media(max-width:959px){.top .sec{display:none}.top .lang{margin-left:0;padding-left:0;border:0}.hero .fig svg{max-width:520px}}
+@media(max-width:380px){.act .cv{padding:9px 11px;font-size:.9375rem}.go{font-size:.9375rem;padding:10px 0}.role{font-size:.8125rem}}
+@media(min-width:960px){.intro{padding:clamp(28px,2.8vw,44px) 0 clamp(34px,3.2vw,48px);gap:0 64px}.intro h1{font-size:clamp(3.25rem,4.6vw,3.875rem)}#work{padding-top:clamp(40px,4vw,52px)!important}}
+@media(max-width:760px){.hero .fig svg{margin-top:14px}.hero .fig figcaption{font-size:1rem}.nota{margin-top:8px}}
 .nb,:lang(zh) strong{white-space:nowrap}
 :lang(zh-Hant) body{font-family:"Instrument Sans","PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif}
 :lang(zh-Hans) body{font-family:"Instrument Sans","PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",system-ui,sans-serif}
