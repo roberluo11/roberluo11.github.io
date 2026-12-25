@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roberto Martín Fernández, Senior Data Scientist</title>
 <link rel="canonical" href="https://roberluo11.github.io/">
+<link rel="alternate" hreflang="en" href="https://roberluo11.github.io/">
+<link rel="alternate" hreflang="zh-TW" href="https://roberluo11.github.io/zh-tw/">
+<link rel="alternate" hreflang="zh-CN" href="https://roberluo11.github.io/zh-cn/">
+<link rel="alternate" hreflang="x-default" href="https://roberluo11.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://roberluo11.github.io/">
 <meta property="og:title" content="Roberto Martín Fernández, Senior Data Scientist">
@@ -28,7 +32,10 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:2
 .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
 .hero{background:var(--mist)}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding-top:26px;flex-wrap:wrap}
-.top b{font-weight:600}
+.top b{font-weight:600;margin-right:auto}
+.top .lang{gap:14px;padding-left:24px;border-left:1px solid var(--pale)}.lang [aria-current]{font-weight:600}
+:lang(zh) h1,:lang(zh) h2,:lang(zh) h3,:lang(zh) h4,:lang(zh) strong{letter-spacing:0}:lang(zh) h1{line-height:1.22;font-size:clamp(2rem,4.4vw,3.1rem);max-width:none}:lang(zh) h2{line-height:1.3}:lang(zh) strong{font-size:clamp(2.25rem,3.6vw,2.9rem);line-height:1.2}
+:lang(zh) body{line-height:1.8;line-break:strict}
 .top b span{font-weight:400;color:var(--soft);margin-left:.5em}
 .top nav{display:flex;gap:24px}
 .top nav a{color:var(--ink);text-decoration:none}
@@ -72,15 +79,17 @@ td span{display:block;color:var(--soft)}
 .end p{margin-top:16px;color:#c9d4ea;max-width:36em}
 .end ul{list-style:none;padding:0;margin-top:30px;display:flex;flex-wrap:wrap;gap:12px 36px;font-size:1.125rem}
 .end a{color:#fff}.end a:focus-visible{outline-color:#fff}
-@media(max-width:760px){.wrap{padding:0 20px}.job,.own .cols,.fig,.flow,dl,.about .wrap{grid-template-columns:1fr}.top nav{gap:18px}td{display:block;padding:0}td:first-child{padding-top:16px;width:auto}td:last-child{border:0;padding-bottom:16px}}
+@media(max-width:760px){.wrap{padding:0 20px}.job,.own .cols,.fig,.flow,dl,.about .wrap{grid-template-columns:1fr}.top nav{gap:18px}td{display:block;padding:0}td:first-child{padding-top:16px;width:auto}.top .lang{padding-left:0;border:0}td:last-child{border:0;padding-bottom:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.nb,:lang(zh) strong{white-space:nowrap}
 </style>
 </head>
 <body>
 <main>
 <div class="hero"><div class="wrap">
   <header class="top"><b>Roberto Martín Fernández<span lang="zh-Hant">羅問真</span></b>
-    <nav aria-label="Sections"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    <nav class="lang" aria-label="Language"><a href="./" lang="en" hreflang="en" aria-current="page">English</a><a href="zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體</a><a href="zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体</a></nav></header>
   <h1>Hi, I’m Roberto. I build AI tools that take the repetitive work off business teams.</h1>
   <p class="lead">I’m a Senior Data Scientist in Madrid, with 8 years of experience. These days I work on applied AI and LLM engineering at Orange, and I run my own product in my spare time.</p>
   <a class="cv" href="CV-Roberto-Martin.pdf">Download my CV (PDF)</a>
